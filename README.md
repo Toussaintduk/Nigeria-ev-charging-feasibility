@@ -1,39 +1,50 @@
-# EV Charging Feasibility Assessment — Rubochi, Nigeria
+# Solar-Powered Electric Motorcycle Charging: Rubochi Case Study
+
+**Final Project | Rubochi, Federal Capital Territory, Nigeria | 2026**
 
 ## Overview
 
-This project uses GIS and Python to assess potential electric-motorcycle charging locations in Rubochi, Federal Capital Territory (FCT), Nigeria, considering existing utility-grid and solar mini-grid infrastructure.
+This project examines the feasibility of integrating electric motorcycle charging with an existing solar mini-grid in Rubochi, Nigeria. Developed as a final project with technical guidance from **Dr. Bello Salman**, Technical Advisor at Nigeria's **Rural Electrification Agency (REA)**, the case study explores practical considerations for an EV charging framework in Nigeria in the context of the **Nigerian–Korean Energy Project**.
 
-The analysis integrates road accessibility, settlement distribution, population estimates, demand hubs, and electricity-infrastructure proximity to support preliminary charging-location planning.
+## Public Project Context
 
-## Data Used
+The Nigerian–Korean Energy Project commissioned a **900 kWp solar mini-grid at Rubochi** in February 2026, alongside a **100 kWp system in Ikwa**. These facilities are part of a rural electrification initiative supported by the governments of Nigeria and the Republic of Korea.
 
-| Dataset | Source | Purpose |
-|---|---|---|
-| Road network | OpenStreetMap (OSM) | Road connectivity and network-distance analysis |
-| Settlement extents | GRID3 Nigeria | Settlement distribution and spatial screening |
-| Buildings and population proxies | OpenStreetMap / GRID3 | Estimating population distribution and coverage |
-| Community destinations | OpenStreetMap | Identifying markets, facilities, and potential demand hubs |
-| Mini-grid information | REA / Nigeria SE4All | Infrastructure proximity and site assessment |
-| EV energy assumptions | Scenario-based estimates | Estimating preliminary fleet charging demand |
+**Sources:**
+- [Republic of Korea Government](https://www.korea.net/Events/Overseas/view?articleId=25990)
+- [Korean Embassy in Nigeria](https://ng.mofa.go.kr/ng-en/brd/m_9860/view.do?seq=757284)
 
-## Key Analyses
+## Scope and Key Takeaways
 
-- GIS suitability screening of 71 candidate charging locations.
-- Spatial Suitability Index based on roads, destinations, and mini-grid accessibility.
-- Population coverage assessment using a 1.5 km road-network catchment.
-- Preliminary charging-station selection using a greedy algorithm.
-- Illustrative electricity-demand scenarios for electric motorcycles.
+The assessment considers existing electricity consumption, potential surplus capacity, charging demand, and operational constraints.
 
-## Tools
+The main technical takeaways are:
 
-Python · Jupyter Notebook · GeoPandas · OSMnx · NetworkX · Pandas · Matplotlib
+- **Available charging capacity:** Installed solar PV capacity does not directly represent available charging power. Existing demand, solar generation variability, and system operating constraints must be considered.
+- **Charging schedules and energy storage:** The number of electric motorcycles that can be supported depends on charging schedules and available energy.
+- **Technical feasibility:** Site-specific operational data and charging demand assumptions are essential for evaluating EV charging integration and future infrastructure requirements.
 
-## Project Status
+These are qualitative engineering findings. Detailed consumption estimates and site-level operational results are not publicly disclosed.
 
-**Ongoing preliminary feasibility assessment.** Charging locations, electricity availability, and fleet requirements require further field and technical verification.
+## Tools and Technologies
 
-## Author
+- **Python (Jupyter Notebook):** Data processing, electricity consumption analysis, EV charging demand estimation, technical calculations, and visualization.
+- **QGIS:** Geospatial analysis, site mapping, and visualization of the project location and surrounding infrastructure.
 
-**Toussaint Dukundimana**  
-Carnegie Mellon University Africa
+## Project Materials
+
+The analysis is organized into three Jupyter notebooks:
+
+- `Rubochi_EV_Case_Study.ipynb` — Overall EV charging feasibility assessment.
+- `Rubochi_EV_Simplified.ipynb` — Simplified charging demand and capacity analysis.
+- `Rubochi_Plant_Consumption_Analysis.ipynb` — Electricity consumption assessment.
+
+Operational datasets and detailed infrastructure information are not publicly shared.
+
+## Acknowledgments
+
+This work was completed as a **final project** with technical guidance from **Dr. Bello Salman**, Technical Advisor at Nigeria's **Rural Electrification Agency (REA)**.
+
+The project draws on the Rubochi case study within the **Nigerian–Korean Energy Project**, contributing analytical insights relevant to the development of an electric mobility charging framework in Nigeria.
+
+*This independent academic case study does not imply official endorsement by REA or the Nigerian–Korean Energy Project.*
